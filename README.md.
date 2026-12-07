@@ -1,0 +1,71 @@
+
+# Smart Irrigation & Water Efficiency Rural System
+
+## Project Overview
+An IoT-based smart irrigation system developed using ESP32 to automate water supply based on real-time soil moisture conditions.
+
+The system helps reduce water wastage, improve irrigation efficiency, and support sustainable agriculture.
+
+## Objectives
+- Monitor soil moisture continuously.
+- Monitor temperature and humidity.
+- Automatically control the water pump.
+- Reduce unnecessary water consumption.
+- Provide real-time monitoring through IoT platforms.
+- Develop a low-cost solution for farmers.
+
+## Hardware Components
+- ESP32 Microcontroller
+- Soil Moisture Sensor
+- DHT11 Temperature and Humidity Sensor
+- Relay Module
+- Water Pump
+- Power Supply
+
+## Software and Technologies
+- Arduino IDE
+- Embedded C
+- Blynk IoT / ThingSpeak
+- Wi-Fi Communication
+
+## Working Principle
+1. The soil moisture sensor measures the moisture level.
+2. Sensor readings are sent to the ESP32.
+3. When the soil becomes dry, ESP32 activates the relay.
+4. The relay switches ON the water pump.
+5. When the required moisture level is reached, the pump switches OFF.
+6. Sensor data can be monitored remotely through an IoT platform.
+
+## Methodology
+1. Identify problems in traditional irrigation.
+2. Select suitable hardware components.
+3. Design and connect the circuit.
+4. Develop the ESP32 program using Arduino IDE.
+5. Integrate the IoT monitoring platform.
+6. Test the system under different soil conditions.
+
+## Expected Benefits
+- Efficient water management.
+- Reduced manual intervention.
+- Automated irrigation.
+- Improved soil moisture management.
+- Affordable solution for small and medium-scale farmers.
+
+## Future Enhancements
+- Solar-powered irrigation.
+- AI-based irrigation prediction.
+- Advanced cloud monitoring.
+- Improved water management analytics.
+
+## Team Members
+- Jeffy Sansuiya S
+- Alagammal V
+- Krishna Kumar A P
+
+## Institution
+KIT – Kalaignarkarunanidhi Institute of Technology
+
+Department of Electrical and Electronics Engineering
+
+## Project Guide
+Dr. S. Rathinamala
